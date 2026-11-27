@@ -1,22 +1,268 @@
 
-#include <stdio.h>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mrs Ahmadi | By Iman</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #17243d, #080c16 65%);
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.card {
+    width: 100%;
+    max-width: 750px;
+    padding: 50px 30px;
+    text-align: center;
+    background: rgba(15, 24, 42, 0.92);
+    border: 1px solid #c9a44c;
+    border-radius: 22px;
+    box-shadow: 0 0 40px rgba(201,164,76,0.15);
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #e7c574;
+    font-size: clamp(32px, 7vw, 48px);
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px #c9a44c;
+}
+
+.subtitle {
+    color: #b8c6dc;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.line {
+    width: 100px;
+    height: 2px;
+    background: #c9a44c;
+    margin: 25px auto;
+}
+
+.message {
+    font-size: 19px;
+    line-height: 1.9;
+    color: #f1e6c9;
+    margin: 20px auto 35px;
+    max-width: 550px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 16px 28px;
+    transition: 0.3s;
+}
+
+.view-btn {
+    color: #101827;
+    background: linear-gradient(135deg, #f3d88d, #b78a32);
+    box-shadow: 0 0 20px rgba(201,164,76,0.25);
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(231,197,116,0.5);
+}
+
+#codeBox {
+    display: none;
+    margin-top: 30px;
+    text-align: left;
+    animation: appear 0.5s ease;
+}
+
+.code-header {
+    background: #24334b;
+    padding: 12px;
+    border-radius: 10px 10px 0 0;
+    color: #e7c574;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+pre {
+    background: #080d18;
+    color: #a9e6bd;
+    padding: 20px;
+    border: 1px solid #34435a;
+    border-radius: 0 0 10px 10px;
+    overflow-x: auto;
+    white-space: pre;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.copy-btn {
+    background: #c9a44c;
+    color: #101827;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 40px;
+    color: #c9a44c;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+footer span {
+    color: #ff647c;
+}
+
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    color: rgba(231,197,116,0.35);
+    font-size: 20px;
+    z-index: -1;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="icon">💻</div>
+
+    <h1>MRS AHMADI</h1>
+
+    <p class="subtitle">
+        My Wonderful Computer Science Teacher
+    </p>
+
+    <div class="line"></div>
+
+    <div class="message">
+        Thank you for inspiring me to learn,
+        create, and never give up.
+
+        <br><br>
+
+        You are not just a teacher,
+        you are an inspiration! ✨
+    </div>
+
+    <button class="view-btn" onclick="showCode()">
+        VIEW MY CODE 💻
+    </button>
+
+    <div id="codeBox">
+
+        <div class="code-header">
+            <span>📄 My First C Program</span>
+            <button class="copy-btn" onclick="copyCode()">
+                COPY CODE
+            </button>
+        </div>
+
+        <pre id="code"></pre>
+
+    </div>
+
+    <footer>
+        Created with <span>❤️</span> by IMAN
+    </footer>
+
+</div>
+
+<script>
+
+const myCode = `#include <stdio.h>
 
 int main() {
 
     char name[] = "MRS AHMADI";
-printf("My First Creatied!\n");
-    printf("************************\n");
-    printf("*                      *\n");
-    printf("*   Hello %s!    *\n", name);
-    printf("*                      *\n");
-    printf("*  You are the best!    *\n");
-    printf("*                      *\n");
-    printf("*  Never give up!      *\n");
-    printf("*                      *\n");
-    printf("************************\n");
 
+    printf("My First Creation!\\n");
+    printf("************************\\n");
+    printf("*                      *\\n");
+    printf("*   Hello %s!    *\\n", name);
+    printf("*                      *\\n");
+    printf("*  You are the best!   *\\n");
+    printf("*                      *\\n");
+    printf("*  Never give up!      *\\n");
+    printf("*                      *\\n");
+    printf("************************\\n");
 
-    printf("created by:");
-    printf("IMAN❤️");
+    printf("Created by: ");
+    printf("IMAN ❤️");
+
     return 0;
+}`;
+
+function showCode() {
+    const box = document.getElementById("codeBox");
+
+    if (box.style.display === "block") {
+        box.style.display = "none";
+    } else {
+        document.getElementById("code").textContent = myCode;
+        box.style.display = "block";
+        box.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+    }
 }
+
+function copyCode() {
+    navigator.clipboard.writeText(myCode)
+    .then(() => {
+        alert("Code copied successfully! ❤️");
+    })
+    .catch(() => {
+        alert("Please select and copy the code manually.");
+    });
+}
+
+</script>
+
+</body>
+</html>
